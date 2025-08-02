@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menú</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <section id="welcome-screen">
+    <img src="logo.jpg" alt="Logo La Ruta" class="logo">
+    <h1>La Ruta</h1>
+    <button id="enter-menu">Ver Menú</button>
+  </section>
+
+  <div class="language-selector">
+  <img src="spa.png" alt="Español" data-lang="es" />
+  <img src="fra.png" alt="Français" data-lang="fr" />
+  <img src="ita.png" alt="Italiano" data-lang="it" />
+  <img src="ale.png" alt="Deutsch" data-lang="de" />
+  <img src="ing.png" alt="English" data-lang="en" />
+</div>
+
+<header>
+  <h1>La Ruta</h1>
+  <nav id="menu-tabs">
+    <button data-section="cafe" data-i18n="menu.cafe">Café</button>
+    <button data-section="cervezas" data-i18n="menu.cervezas">Cervezas</button>
+    <button data-section="refrescos" data-i18n="menu.refrescos">Refrescos</button>
+    <button data-section="chupitos" data-i18n="menu.chupitos">Chupitos</button>
+    <button data-section="zumos" data-i18n="menu.zumos">Zumos y Agua</button>
+    <button data-section="alcoholicas" data-i18n="menu.alcoholicas">Bebidas Alcohólicas</button>
+    <button data-section="vinos" data-i18n="menu.vinos">Vinos</button>
+    <button data-section="tapas" data-i18n="menu.tapas">Tapas</button>
+    <button data-section="bocadillos" data-i18n="menu.bocadillos">Bocadillos</button>
+    <button data-section="hamburguesas" data-i18n="menu.hamburguesas">Hamburguesas</button>
+    <button data-section="extras" data-i18n="menu.extras">Extras</button>
+  </nav>
+</header>
+
+
+<main id="menu-content">
+  <section id="cafe" class="menu-section active">
+    <h2 data-i18n="sections.cafe">Café</h2>
+    <ul>
+      <li data-i18n="items.barraquito">Barraquito - 2.50€</li>
+      <li data-i18n="items.cafe_solo">Café solo - 1.10€</li>
+      <li data-i18n="items.leche_leche">Leche y leche - 1.40€</li>
+      <li data-i18n="items.espresso">Espresso - 1.50€</li>
+      <li data-i18n="items.americano">Americano - 1.50€</li>
+    </ul>
+  </section>
+
+  <section id="cervezas" class="menu-section">
+    <h2 data-i18n="sections.cervezas">Cervezas</h2>
+    <ul>
+      <li data-i18n="items.dorada_pilsen">Dorada Pilsen - 1.50€</li>
+      <li data-i18n="items.dorada_especial">Dorada especial - 2.00€</li>
+      <li data-i18n="items.dorada_sin_limon">Dorada sin con limón - 1.60€</li>
+      <li data-i18n="items.dorada_sin_alcohol">Dorada sin alcohol - 2.00€</li>
+      <li data-i18n="items.caña">Caña - 1.50€</li>
+      <li data-i18n="items.jarra">Jarra - 2.50€</li>
+      <li data-i18n="items.desperados">Desperados - 3.00€</li>
+      <li data-i18n="items.coronita">Coronita - 3.00€</li>
+      <li data-i18n="items.heineken">Heinikken - 1.40€</li>
+      <li data-i18n="items.estrella_galicia">Estrella Galicia - 1.30€</li>
+    </ul>
+  </section>
+
+  <section id="refrescos" class="menu-section">
+    <h2 data-i18n="sections.refrescos">Refrescos</h2>
+    <ul>
+      <li data-i18n="items.fuze_tea">Fuze tea limón/mango piña - 2.00€</li>
+      <li data-i18n="items.fanta">Fanta naranja/limón - 1.50€</li>
+      <li data-i18n="items.7up">7 up - 1.50€</li>
+      <li data-i18n="items.coca_cola">Coca-cola/cola 0 - 1.50€</li>
+      <li data-i18n="items.tonica">Tónica SCHEPPES - 1.50€</li>
+      <li data-i18n="items.aquarius">Acuarius naranja/limón - 2.00€</li>
+      <li data-i18n="items.redbull">Redbull - 3.00€</li>
+    </ul>
+  </section>
+
+  <section id="chupitos" class="menu-section">
+    <h2 data-i18n="sections.chupitos">Chupitos</h2>
+    <ul>
+      <li data-i18n="items.jagermeister">Jägermeister - 1.80€</li>
+      <li data-i18n="items.ruavieja">Rua vieja - 1.80€</li>
+      <li data-i18n="items.tequila">Tequila - 1.80€</li>
+      <li data-i18n="items.ron_caramelo">Ron caramelo - 1.80€</li>
+      <li data-i18n="items.vodka_caramelo">Vodka caramelo - 1.80€</li>
+    </ul>
+  </section>
+
+  <section id="zumos" class="menu-section">
+    <h2 data-i18n="sections.zumos">Zumos y agua</h2>
+    <ul>
+      <li data-i18n="items.libis_melocoton">Libis de melocotón - 1.50€</li>
+      <li data-i18n="items.libis_pera_pina">Libis pera piña - 1.50€</li>
+      <li data-i18n="items.zumo_natural">Zumo de naranja natural - 3.00€</li>
+      <li data-i18n="items.agua_gas_05">Agua con gas 0.5L - 1.50€</li>
+      <li data-i18n="items.agua_sin_gas_05">Agua sin gas 0.5L - 1.00€</li>
+      <li data-i18n="items.agua_sin_gas_15">Agua sin gas 1.5L - 2.00€</li>
+    </ul>
+  </section>
+
+  <section id="alcoholicas" class="menu-section">
+    <h2 data-i18n="sections.alcoholicas">Bebidas alcohólicas</h2>
+    <ul>
+      <li data-i18n="items.vodka_smirnoff">Vodka Smirnoff - 3.00€</li>
+      <li data-i18n="items.gin_beefeater">Gyn Beefeater - 3.00€</li>
+      <li data-i18n="items.jb">Wiski JB - 3.00€</li>
+      <li data-i18n="items.johnnie_black">Wiski Jonnie Black - 6.50€</li>
+      <li data-i18n="items.johnnie_red">Wiski Jonnie Red - 3.00€</li>
+      <li data-i18n="items.ron_arehucas_oro">Ron Arehucas oro - 3.00€</li>
+      <li data-i18n="items.ron_arehucas_blanco">Ron Arehucas blanco - 3.00€</li>
+      <li data-i18n="items.ron_bacardi">Ron Bacardi blanco - 3.00€</li>
+      <li data-i18n="items.martini">Martini blanco - 3.00€</li>
+      <li data-i18n="items.aperol">Aperol - 5.00€</li>
+      <li data-i18n="items.magno">Brandy Magno - 2.50€</li>
+    </ul>
+  </section>
+
+  <section id="vinos" class="menu-section">
+    <h2 data-i18n="sections.vinos">Vinos</h2>
+    <ul>
+      <li data-i18n="items.tinto">Vino Tinto - 3.00€</li>
+      <li data-i18n="items.blanco">Vino Blanco - 3.00€</li>
+      <li data-i18n="items.rosado">Vino Rosado - 3.00€</li>
+      <li data-i18n="items.casa">Vino De La Casa - 2.50€/1.50€</li>
+    </ul>
+  </section>
+
+  <section id="tapas" class="menu-section">
+    <h2 data-i18n="sections.tapas">Tapas</h2>
+    <ul>
+      <li data-i18n="items.carne_fiesta">Carne fiesta - 7.00€</li>
+      <li data-i18n="items.papas_locas">Papas locas - 4.00€</li>
+      <li data-i18n="items.papas_bravas">Papas con salsa bravas - 5.00€</li>
+      <li data-i18n="items.papas_mechada">Papas con mechada - 4.00€</li>
+    </ul>
+  </section>
+
+  <section id="bocadillos" class="menu-section">
+    <h2 data-i18n="sections.bocadillos">Bocadillos</h2>
+    <ul>
+      <li data-i18n="items.lomo">Lomo - 5.00€</li>
+      <li data-i18n="items.ternera">Ternera - 5.00€</li>
+      <li data-i18n="items.bacon">Bacón - 5.00€</li>
+      <li data-i18n="items.tortilla_espanola">Tortilla española - 5.00€</li>
+      <li data-i18n="items.tortilla_francesa">Tortilla francesa - 5.00€</li>
+      <li data-i18n="items.jamon_queso">Jamón y queso - 3.00€</li>
+      <li data-i18n="items.sandwich_mixto">Sandwich mixto - 3.00€</li>
+      <li data-i18n="items.sandwich_americano">Sandwich americano - 5.00€</li>
+    </ul>
+  </section>
+
+  <section id="hamburguesas" class="menu-section">
+    <h2 data-i18n="sections.hamburguesas">Hamburguesas</h2>
+    <ul>
+      <li data-i18n="items.hamburguesa_ternera">Hamburguesa de ternera - 5.00€</li>
+      <li data-i18n="items.hamburguesa_pollo">Hamburguesa de pollo - 5.00€</li>
+      <li data-i18n="items.hamburguesa_especial">Hamburguesa especial (huevo, bacon y papas fritas) - 7.00€</li>
+    </ul>
+  </section>
+
+  <section id="extras" class="menu-section">
+    <h2 data-i18n="sections.extras">Extras</h2>
+    <ul>
+      <li data-i18n="items.extra_huevo">Huevo - 1.00€</li>
+      <li data-i18n="items.extra_bacon">Bacon - 0.50€</li>
+    </ul>
+  </section>
+</main>
+
+
+  <script src="script.js"></script>
+</body>
+</html>

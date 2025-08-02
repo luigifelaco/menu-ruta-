@@ -1,0 +1,189 @@
+/* Variables para personalizar rápido */
+:root {
+  --bg: #111;
+  --panel: #1e1e1e;
+  --text: #f4f4f4;
+  --accent: #e67e22;
+  --border: #333;
+  --font-heading: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+/* Bienvenida con logo a pantalla completa */
+#welcome-screen {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+  background-color: #111;
+  overflow: hidden;
+  padding: 1rem;
+  text-align: center;
+}
+
+#welcome-screen .logo {
+  max-width: 100%;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 2rem;
+}
+
+#welcome-screen button {
+  background: #f39c12;
+  color: #111;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  z-index: 2;
+}
+
+#welcome-screen button:hover {
+  background: #ffb84d;
+}
+
+/* Responsive ajuste del botón */
+@media (max-width: 600px) {
+  #welcome-screen .logo {
+    max-height: 60vh;
+  }
+
+  #welcome-screen button {
+    padding: 0.7rem 1.2rem;
+    font-size: 1rem;
+  }
+}
+
+
+#welcome-screen button:hover {
+  background: #ffb84d;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-heading);
+  line-height: 1.4;
+}
+
+header {
+  background: var(--panel);
+  padding: 1rem;
+  text-align: center;
+  border-bottom: 2px solid var(--border);
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+nav {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3rem;
+}
+
+nav button {
+  background: transparent;
+  border: 1px solid var(--border);
+  color: var(--text);
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+nav button.active,
+nav button:hover {
+  background: var(--accent);
+  color: var(--bg);
+  border-color: var(--accent);
+}
+
+.language-selector {
+  background: var(--panel);
+  padding: 0.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  border-bottom: 2px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.language-selector img {
+  width: 28px;
+  cursor: pointer;
+  opacity: 0.7;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.language-selector img:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+main {
+  padding: 1.5rem;
+}
+
+.menu-section {
+  display: none;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.menu-section.active {
+  display: block;
+}
+
+.menu-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+  color: var(--accent);
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.3rem;
+  text-transform: uppercase;
+}
+
+.menu-section ul {
+  list-style: none;
+}
+
+.menu-section li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.menu-section li:last-child {
+  border-bottom: none;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header h1 { font-size: 1.5rem; }
+  nav button { padding: 0.3rem 0.6rem; font-size: 0.9rem; }
+  .language-selector img { width: 24px; }
+}
